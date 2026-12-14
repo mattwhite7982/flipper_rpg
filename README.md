@@ -31,3 +31,7 @@ Turn real-world NFC tags into XP, loot, and epic boss battles!
 | **Right** | Heavy Strike in battle (higher damage, lower accuracy) |
 | **Left** | Drink Healing Potion in battle |
 | **Back** | Return to previous menu / Cancel scan |
+
+## Disclaimer
+
+**NFC RPG is strictly read-only.** It only reads the public Unique Identifier (UID) during standard ISO14443-3A polling and never sends write, format, or modification commands to your tags. However, this software is provided "as is" without warranty of any kind—use at your own risk.
